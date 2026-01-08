@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>بايت ليبيا Byte Libya</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <a href=""></a>
+  <style>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+    body {
+      margin: 0;
+      font-family: Tahoma, Arial, sans-serif;
+      background: linear-gradient(135deg, #00a89a, #204043, #075a7d);
+      color: #fff;
+    }
+    header {
+      text-align: center;
+      padding: 40px 20px;
+    }
+    .logo-box {
+      width: 140px;
+      height: 140px;
+      margin: 0 auto 15px;
+      border-radius: 20px;
+      background: rgba(255,255,255,0.15);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      color: #ddd;
+    }
+    .logo-box img {
+      max-width: 100%;
+      max-height: 100%;
+      border-radius: 20px;
+    }
+    
+    header h1 {
+      margin: 10px 0 5px;
+      font-size: 40px;
+    }
+    header p {
+      margin: 0;
+      opacity: 0.85;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 30px 20px 60px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+    }
+    .card {
+      background: rgba(255,255,255,0.12);
+      border-radius: 20px;
+      padding: 25px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 15px 35px rgba(0,0,0,0.35);
+    }
+    .icon-box {
+      width: 90px;
+      height: 90px;
+      margin: 0 auto 15px;
+      border-radius: 18px;
+      background: rgba(255,255,255,0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      color: #eee;
+    }
+    .icon-box img {
+      max-width: 70%;
+      max-height: 70%;
+    }
+    .card h2 {
+      margin: 10px 0 10px;
+      font-size: 22px;
+    }
+    .card p {
+      font-size: 14px;
+      opacity: 0.9;
+      margin-bottom: 20px;
+    }
+    .price {
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 15px;
+      color: #ffd369;
+    }
+    .buy-btn {
+      display: inline-block;
+      padding: 12px 26px;
+      background: linear-gradient(135deg, #ffd369, #ffb703);
+      color: #000;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .buy-btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    }
+
+
+
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 13px;
+      opacity: 0.7;
+    }
+
+
+
+
+
+
+
+
+
+
+
+/* ===== مستطيل نيون حول العنوان ===== */
+
+.neon-box {
+  display: inline-block;
+  padding: 10px 30px;
+  border-radius: 30px 30px 30px 30px; /* حواف مائلة */
+  color: #ffffff;
+  font-weight: bold;
+  letter-spacing: 1px;
+  background: rgba(0, 0, 0, 0.25);
+  border: 2px solid #36ffbc;
+
+  box-shadow:
+    0 0 10px rgba(23, 255, 255, 0.8),
+    0 0 25px rgba(94, 252, 255, 0.6),
+    inset 0 0 10px rgba(0, 177, 130, 0.5);
+
+  animation: neonPulse 2.5s ease-in-out infinite;
+}
+
+/* أنيميشن النيون */
+@keyframes neonPulse {
+  from {
+    box-shadow:
+      0 0 8px rgba(91, 255, 236, 0.6),
+      0 0 20px rgba(7, 255, 234, 0.4),
+      inset 0 0 8px rgba(0, 141, 129, 0.4);
+  }
+  to {
+    box-shadow:
+      0 0 15px rgb(48, 255, 207),
+      0 0 35px rgba(0, 214, 196, 0.8),
+      inset 0 0 12px rgba(0, 135, 124, 0.7);
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  </style>
+</head>
+
+
+
+
+
+<body>
+
+
+
+
+
+
+
+
+
+
+
+  
+
+<header>
+
+
+
+
+
+    
+  <!-- مكان صورة لوقو الصفحة -->
+  <div class="logo-box">
+    <!-- ضع صورة اللوقو هنا -->
+    <!-- <img src="logo.png" alt="Logo"> -->
+     <img src="لقطة شاشة 2025-09-11 162258.png" alt="">
+
+  </div>
+  <h1>Byte Libya</h1>
+  <p>بيع حسابات Canva Pro و CapCut Pro و Snapchat Plus</p>
+</header>
+
+<div class="container">
+
+  <!-- Canva Pro -->
+  <div class="card">
+    <div class="icon-box">
+      <!-- أيقونة Canva -->
+      <!-- <img src="canva.png" alt="Canva"> -->
+       <img src="cccccccccccccc.png" alt="">
+      
+    </div>
+    <h2>Canva Pro</h2>
+    <p>تصميم احترافي بدون علامات مائية مع كل المميزات.</p>
+    <div class="price">السعر:50د.ل</div>
+    <a 
+  href="https://wa.me/218912323351?text=السلام عليكم، نبي شراء هذا المنتج"
+  target="_blank"
+  class="buy-btn">
+  شراء الآن
+</a>
+
+  </div>
+
+  <!-- CapCut Pro -->
+  <div class="card">
+    <div class="icon-box">
+      <!-- أيقونة CapCut -->
+      <!-- <img src="capcut.png" alt="CapCut"> -->
+      <img src="Capcut_logo_Bubble_style_icon_design-removebg-preview.png" alt="">
+    </div>
+    <h2>CapCut Pro</h2>
+    <p>مونتاج احترافي، مؤثرات حصرية، وجودة عالية.</p>
+    <div class="price">السعر:70د.ل</div>
+    <a 
+  href="https://wa.me/218912323351?text=السلام عليكم، نبي شراء هذا المنتج"
+  target="_blank"
+  class="buy-btn">
+  شراء الآن
+</a>
+
+
+  </div>
+
+  <!-- Snapchat Pro -->
+  <div class="card">
+    <div class="icon-box">
+      <!-- أيقونة Snapchat -->
+      <!-- <img src="snapchat.png" alt="Snapchat"> -->
+      <img src="sssss.png" alt="">
+    </div>
+    <h2>Snapchat Plus</h2>
+    <p>مميزات إضافية وتجربة متقدمة على سنابشات.</p>
+    <div class="price">السعر:60د.ل  </div>
+    <a 
+  href="https://wa.me/218912323351?text=السلام عليكم، نبي شراء هذا المنتج"
+  target="_blank"
+  class="buy-btn">
+  شراء الآن
+</a>
+
+  </div>
+
+</div>
+
+
+
+
+
+
+<!-- ===== قسم الدعم الفني ===== -->
+<section class="support-section">
+
+ <!-- ===== قسم الدعم الفني ===== -->
+<section class="support-section">
+  <center>
+    <h2><span class="neon-box">الدعم الفني</span></h2>
+  </center>
+  <center>
+    <p>لو واجهتك أي مشكلة أو عندك استفسار، تواصل معنا مباشرة</p>
+  </center>
+
+  <div class="support-icons">
+    <!-- أيقونة واتساب -->
+    <a href="https://wa.me/218912323351" target="_blank" class="support-btn">
+      <img src="whwh.png" alt="واتساب">
+    </a>
+
+
+<!-- فيسبوك -->
+  <a href="https://www.facebook.com/profile.php?id=61580726907364" target="_blank" class="support-btn">
+    <img src="Fecebook png image.png" alt="فيسبوك">
+  </a>
+
+
+
+
+
+
+
+    <!-- أيقونة تيليجرام -->
+    <a href="https://t.me/Bayte Libya" target="_blank" class="support-btn">
+      <img src="tttttttttttttttttt.png" alt="تيليجرام">
+    </a>
+
+    <!-- أيقونة إيميل -->
+    <a href="mailto:er7ayem1@gmail.com" class="support-btn">
+      <img src="gggggggggggggg.png" alt="إيميل">
+    </a>
+  </div>
+</section>
+
+<style>
+.support-icons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 15px;
+}
+
+.support-btn img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.support-btn img:hover {
+  transform: scale(1.1);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* إذا تحب تضيف نص تحت كل أيقونة */
+.support-btn span {
+  display: block;
+  text-align: center;
+  margin-top: 5px;
+  font-size: 14px;
+  color: #fff;
+  text-decoration: none; /* بدون خط */
+}
+</style>
+
+<!-- ===== نهاية الدعم الفني ===== -->
+
+
+
+
+<!-- ===== نبذة عنا ===== -->
+<section id="about" class="about-section">
+  <center>
+    <h2><span class="neon-box">نبذة عنا</span></h2>
+    <p class="about-text">
+      ✍️ اكتب هنا نبذة عن Byte Libya  
+      <br>
+      مثال: نحن منصة ليبية متخصصة في بيع الحسابات الرقمية
+      مثل Canva Pro و CapCut Pro مع دعم فني سريع وموثوق.
+    </p>
+  </center>
+</section>
+
+
+
+
+
+
+
+<footer>
+  © 2026 جميع الحقوق محفوظة | بايت ليبيا Byte Libya
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
